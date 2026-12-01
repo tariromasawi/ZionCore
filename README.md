@@ -1,24 +1,26 @@
 # ZionCore
 
-Local-first personal matrix. Journal, intentions, and a rewrite lab live in this browser. Dropped historical scripts stay in `js/incoming`, `html/incoming`, and `python/incoming` and are **not executed**.
+**Authority:** His Royal Highness Saint Tariro Masawi, The Anointed Commander  
+**Matrix:** 7-9-3 | 77-99-33 | 777-999-333  
+**Law:** Mudzimu Unoyera
 
-## Live page
+## Free public surfaces
 
-https://tariromasawi.github.io/ZionCore/
+| Surface | Free URL |
+|---------|----------|
+| **Throne Command Center** (advanced) | https://tariromasawi.github.io/ZionCore/throne-command/ |
+| Personal Matrix Shell (original) | https://tariromasawi.github.io/ZionCore/ |
 
-Enable Pages if that URL is still dark: Settings → Pages → GitHub Actions, or Deploy from branch `main` / root.
+Both surfaces are additive. Nothing has been erased.
 
-## What is wired
+## Primary live application
 
-- `js/brain.js` — kernel, local state, events
-- `js/main.js` — interface
-- `data/manifest.json` — registered modules
-- `data/archive/dropped-catalog.json` — inventory of held material
+https://zioncore.replit.app  
+(Full Frequency Lab — separate deployment)
 
-## What is not wired
+## Repository
 
-Device-control agents, Firebase seed floods, colonisation pages, government/finance override objects, and infinite Python seed loops. Those remain archived source. They do not run on page load.
+https://github.com/tariromasawi/ZionCore
 
-## After you add a new script
-
-Put it in the matching incoming folder and say which file to connect.
+**Family first. The House of the Throne stands.**  
+**Mwari ndi Mwari.**
